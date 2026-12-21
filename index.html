@@ -3,28 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>kurimob-cmd のブラウザツール一覧｜登録不要・無料の開発ツールと家紋メーカー</title>
-<meta name="description" content="ブラウザだけで使える無料ツール一覧。ブックマークレット版curlクライアントCurlLet、リクエスト・インターセプターInterceptlet、複数ログ統合Log Detective、HAR解析HAR Analyzer、名前を漢字の家紋にするKamon Maker。Free browser-only tools, no sign-up.">
+<title>kurimob-cmd のブラウザアプリ一覧｜全40本・登録不要・無料</title>
+<meta name="description" content="ブラウザだけで動く無料アプリ全40本の一覧。和シリーズ13本、子どもの学習5本、暮らしの台帳5本、開発者ツール4本、遊び・レトロ12本、資格試験1本。登録不要、データは端末の中だけ。40 free browser-only apps, no sign-up.">
 <link rel="canonical" href="https://kurimob-cmd.github.io/">
 <meta name="robots" content="index,follow">
-<meta property="og:title" content="kurimob-cmd — Free browser-only tools">
-<meta property="og:description" content="Bookmarklet curl client, request interceptor, log timeline, HAR analyzer, and a name-to-kanji kamon maker. No sign-up, data stays in your browser.">
+<meta property="og:title" content="kurimob-cmd — 40 free browser-only apps">
+<meta property="og:description" content="Japanese name makers, kids learning, ledgers, developer tools and retro games. No sign-up, data stays in your browser.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kurimob-cmd.github.io/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"kurimob-cmd tools","url":"https://kurimob-cmd.github.io/","inLanguage":["ja","en"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"kurimob-cmd apps","url":"https://kurimob-cmd.github.io/","inLanguage":["ja","en"]}</script>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#0d1117;color:#e6edf3;font-family:system-ui,-apple-system,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7}
-.wrap{width:min(94vw,860px);margin:0 auto;padding:28px 0 48px}
+.wrap{width:min(94vw,900px);margin:0 auto;padding:28px 0 48px}
 h1{font-size:clamp(26px,6vw,40px);line-height:1.3;margin:0 0 8px}
-.lead{color:#a8b8c8;margin:0 0 24px}
-.card{background:#161b22;border:1px solid #30363d;border-radius:16px;padding:18px 20px;margin:14px 0}
-.card h2{margin:0 0 6px;font-size:20px}
-.card p{margin:6px 0}
-.card a{color:#79c0ff;display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+h2{font-size:22px;margin:32px 0 10px} h2 small{color:#a8b8c8;font-size:14px;font-weight:400}
+.lead{color:#a8b8c8;margin:0 0 8px}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+li{background:#161b22;border:1px solid #30363d;border-radius:14px;padding:14px 16px}
+li a{color:#79c0ff;display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:17px}
+li span{display:block;color:#a8b8c8;font-size:14px}
 a:focus-visible{outline:3px solid #79c0ff;outline-offset:2px}
-footer{color:#a8b8c8;font-size:14px;margin-top:28px}
+footer{color:#a8b8c8;font-size:14px;margin-top:36px}
 footer a{color:#79c0ff;display:inline-flex;align-items:center;min-height:44px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -32,40 +33,20 @@ footer a{color:#79c0ff;display:inline-flex;align-items:center;min-height:44px}
 <body>
 <div class="wrap">
 <header>
-<h1>ブラウザだけで使える無料ツール一覧</h1>
-<p class="lead" lang="ja">登録不要・インストール不要。データは端末の中だけ。開発者向けツール4本と、名前を漢字の家紋にするメーカーを紹介します。</p>
-<p class="lead" lang="en">Free browser-only tools — no sign-up, no install, your data stays on your device.</p>
+<h1>ブラウザだけで動く無料アプリ 全40本</h1>
+<p class="lead">登録不要・インストール不要。データは端末の中だけ。和シリーズ、子どもの学習、暮らしの台帳、開発者ツール、遊び・レトロ、資格試験。</p>
+<p class="lead" lang="en">40 free browser-only apps — no sign-up, no install, your data stays on your device.</p>
 </header>
 <main>
-<section class="card" lang="ja" aria-labelledby="curlletH">
-<h2 id="curlletH">CurlLet — ブックマークレット版curlクライアント</h2>
-<p>今開いているページの中で動き、同一オリジン宛てはログイン済みCookie付きでリクエストを送信できます。curlコマンドの取り込み・生成にも対応。</p>
-<p><a href="https://kurimob-cmd.github.io/CurlLet/">CurlLetを使う</a></p>
-</section>
-<section class="card" lang="ja" aria-labelledby="interceptletH">
-<h2 id="interceptletH">Interceptlet — リクエスト・インターセプター</h2>
-<p>fetch / XHR / フォーム送信を止めて書き換えてから送るブックマークレット。ページ自身のオリジンで動くので同一オリジンではCORSの壁がありません。</p>
-<p><a href="https://kurimob-cmd.github.io/Interceptlet/">Interceptletを使う</a></p>
-</section>
-<section class="card" lang="ja" aria-labelledby="logH">
-<h2 id="logH">Log Detective — 複数ログ統合・時計ずれ補正</h2>
-<p>Web・App・DBなど複数のログを、サーバー間の時計ずれを補正して1本の時間軸に統合し、障害の原因を追います。</p>
-<p><a href="https://kurimob-cmd.github.io/LogDetective/">Log Detectiveを使う</a></p>
-</section>
-<section class="card" lang="ja" aria-labelledby="harH">
-<h2 id="harH">HAR Analyzer — HARファイル解析</h2>
-<p>HARファイルをWaterfall表示して遅い通信・エラーを見つけます。AuthorizationやCookieなどの機密ヘッダーはマスキングしたまま共有できます。</p>
-<p><a href="https://kurimob-cmd.github.io/HARAnalyzer/">HAR Analyzerを使う</a></p>
-</section>
-<section class="card" aria-labelledby="kamonH">
-<h2 id="kamonH">Kamon Maker — Your Name in Kanji as a Japanese Family Crest</h2>
-<p lang="en">Type your name and get it as ateji kanji with meanings inside a Japanese family crest (kamon) and hanko stamp.</p>
-<p lang="ja">名前を当て字漢字にして家紋の中に入れる無料メーカー。PNG保存と共有URLに対応。</p>
-<p><a href="https://kurimob-cmd.github.io/KamonMaker/">Kamon Makerを使う / Open Kamon Maker</a></p>
-</section>
+<section aria-labelledby="c0"><h2 id="c0">和シリーズ（13本） <small lang="en">Japanese names & culture</small></h2><ul><li><a href="https://kurimob-cmd.github.io/KamonMaker/">印鑑・家紋メーカー</a><span>名前を当て字漢字にして家紋にする。Emma→恵真</span></li><li><a href="https://kurimob-cmd.github.io/EkinameMaker/">駅名標メーカー</a><span>家族が路線図になる駅名標。壁紙保存・共有リンク</span></li><li><a href="https://kurimob-cmd.github.io/DarumaMaker/">だるま願いメーカー</a><span>名前を漢字にしてだるまに。願いを込めて片目、叶ったらもう片目</span></li><li><a href="https://kurimob-cmd.github.io/OmamoriMaker/">お守りメーカー</a><span>名前を漢字にしてお守りに。願い8種</span></li><li><a href="https://kurimob-cmd.github.io/SamuraiCertificate/">侍名証明書メーカー</a><span>名前から漢字・家紋・称号入りの証明書を発行</span></li><li><a href="https://kurimob-cmd.github.io/UkiyoeCam/">浮世絵カメラ</a><span>写真を木版画風に変換して共有</span></li><li><a href="https://kurimob-cmd.github.io/WagaraMaker/">和柄メーカー</a><span>和柄12種をシームレスパターンで生成。CSS書き出し</span></li><li><a href="https://kurimob-cmd.github.io/WairoMaker/">和色メーカー</a><span>伝統色60色から配色パレット作成</span></li><li><a href="https://kurimob-cmd.github.io/WaonMixer/">和音ミキサー</a><span>雨・蝉・風鈴・寺の鐘・琴を混ぜる和の音風景</span></li><li><a href="https://kurimob-cmd.github.io/ZenGarden/">禅の砂庭</a><span>枯山水の砂庭を指でなぞって熊手模様</span></li><li><a href="https://kurimob-cmd.github.io/KingyoSukui/">金魚すくい</a><span>紙のポイで金魚をすくう夏祭りゲーム。全12種の図鑑</span></li><li><a href="https://kurimob-cmd.github.io/TaiyakiClicker/">たい焼き放置クリッカー</a><span>たい焼きを焼いて売る放置クリッカー</span></li><li><a href="https://kurimob-cmd.github.io/BentoBuilder/">弁当ビルダー</a><span>おかず24種を弁当箱に詰めて映えスコア判定</span></li></ul></section>
+<section aria-labelledby="c1"><h2 id="c1">子どもの学習（5本） <small lang="en">Kids learning</small></h2><ul><li><a href="https://kurimob-cmd.github.io/KanjiMaster/">かんじマスター</a><span>小学1〜6年の漢字読み練習。SRS復習付き</span></li><li><a href="https://kurimob-cmd.github.io/CalcMaster/">けいさんマスター</a><span>0〜6年生向け計算ゲーム</span></li><li><a href="https://kurimob-cmd.github.io/PhonicsMaster/">フォニックスマスター</a><span>文字をタップすると音が鳴る英語フォニックス練習</span></li><li><a href="https://kurimob-cmd.github.io/TimeTrial/">タイムトライアル</a><span>百マス計算などドリルのタイム記録と比較</span></li><li><a href="https://kurimob-cmd.github.io/PocketPet/">ポケットペット</a><span>卵から育てる育成ペット。QRで交流・交配</span></li></ul></section>
+<section aria-labelledby="c2"><h2 id="c2">暮らしの台帳・道具（5本） <small lang="en">Ledgers & everyday tools</small></h2><ul><li><a href="https://kurimob-cmd.github.io/HouseholdBudget/">家計簿</a><span>登録不要の家計簿。CSV書き出し・取り込み</span></li><li><a href="https://kurimob-cmd.github.io/FleaMarketLedger/">フリマ台帳</a><span>フリマの手数料・利益を自動計算</span></li><li><a href="https://kurimob-cmd.github.io/MedicalExpenseLedger/">医療費台帳</a><span>医療費控除の明細書に合わせた集計</span></li><li><a href="https://kurimob-cmd.github.io/SubscLedger/">サブスク棚卸し</a><span>サブスクを月額・年額換算し、解約候補の節約額を計算</span></li><li><a href="https://kurimob-cmd.github.io/Timer/">料理の工程タイマー</a><span>料理の工程を順番にタイマーで回す</span></li></ul></section>
+<section aria-labelledby="c3"><h2 id="c3">開発者ツール（4本） <small lang="en">Developer tools</small></h2><ul><li><a href="https://kurimob-cmd.github.io/LogDetective/">Log Detective</a><span>複数ログを時計ずれ補正して1本の時間軸に統合</span></li><li><a href="https://kurimob-cmd.github.io/HARAnalyzer/">HAR Analyzer</a><span>HARファイルをWaterfall表示。機密ヘッダーはマスキング</span></li><li><a href="https://kurimob-cmd.github.io/Interceptlet/">Interceptlet</a><span>フォーム送信・fetch・XHRを止めて書き換えるブックマークレット</span></li><li><a href="https://kurimob-cmd.github.io/CurlLet/">CurlLet</a><span>ページの中で動くcurlクライアント。同一オリジンはCookie付き</span></li></ul></section>
+<section aria-labelledby="c4"><h2 id="c4">遊び・レトロ（12本） <small lang="en">Play & retro</small></h2><ul><li><a href="https://kurimob-cmd.github.io/DontPushTheButton/">絶対に押すなボタン</a><span>100回分の台本があるジョークゲーム</span></li><li><a href="https://kurimob-cmd.github.io/BingoGalaxy/">ビンゴギャラクシー</a><span>メダルゲーム風ビンゴのブラウザ再現</span></li><li><a href="https://kurimob-cmd.github.io/GameboyCum/">ゲームボーイ風カメラ</a><span>128×112・4階調・網点ディザリングのレトロカメラ</span></li><li><a href="https://kurimob-cmd.github.io/ChiptuneMaker/">チップチューン作曲マシン</a><span>16ステップの8bitループ作曲。曲が75文字のURLに入る</span></li><li><a href="https://kurimob-cmd.github.io/VoiceChanger/">こえへんマスター</a><span>3秒録音して10種のフィルタで声を変える</span></li><li><a href="https://kurimob-cmd.github.io/BounceSynth/">BOUNCE SYNTH</a><span>線を描くと光の玉が跳ね返って音を奏でる</span></li><li><a href="https://kurimob-cmd.github.io/EchoMaze/">ECHO MAZE</a><span>真っ暗な迷路を音波の反響だけを頼りに進む</span></li><li><a href="https://kurimob-cmd.github.io/CityOverlay/">CITY OVERLAY</a><span>世界のエリアのシルエットを実寸で重ねて比べる</span></li><li><a href="https://kurimob-cmd.github.io/OneStrokeJapan/">ONE STROKE JAPAN</a><span>今日の都道府県を記憶だけで一筆描き</span></li><li><a href="https://kurimob-cmd.github.io/SpendAFortuneJP/">SPEND A FORTUNE JP</a><span>60秒で1兆円、使い切れる？</span></li><li><a href="https://kurimob-cmd.github.io/C-SPIN/">C SPIN</a><span>C字の中のボールを落とさないように回し続ける</span></li><li><a href="https://kurimob-cmd.github.io/VOCAL-TRACE/">VOCAL-TRACE</a><span>声の音程・ビブラート・音域をリアルタイム可視化</span></li></ul></section>
+<section aria-labelledby="c5"><h2 id="c5">資格試験（1本） <small lang="en">Exam prep</small></h2><ul><li><a href="https://kurimob-cmd.github.io/KihonJohoQuiz/">基本情報 過去問トレーニング</a><span>科目A対策、全171問。電卓・SRS・解説付き</span></li></ul></section>
 </main>
 <footer>
-<p>その他のアプリ・ツールは <a href="https://github.com/kurimob-cmd">GitHub: kurimob-cmd</a> にあります。 / More apps on GitHub.</p>
+<p>ソースとその他の情報は <a href="https://github.com/kurimob-cmd">GitHub: kurimob-cmd</a> へ。 / Source on GitHub.</p>
 </footer>
 </div>
 </body>
